@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بصمتك في نافس | منصة العلوم التفاعلية</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f0fb;--card:#fff;--tx:#241a3d;--mut:#6b6288;--pri:#6d3fc0;--pri2:#2aa198;--ok:#1f9d55;--bad:#d64545;--bd:#ded6f2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#16111f;--card:#211a30;--tx:#f1ecfb;--mut:#aaa0c6;--pri:#a98bf0;--pri2:#4cc9bd;--ok:#4cd68a;--bad:#ff7b7b;--bd:#3a3050}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#16111f;--card:#211a30;--tx:#f1ecfb;--mut:#aaa0c6;--pri:#a98bf0;--pri2:#4cc9bd;--ok:#4cd68a;--bad:#ff7b7b;--bd:#3a3050}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.7}
+.w{max-width:720px;margin:0 auto;padding:14px}
+.hd{text-align:center;font-size:.85rem;color:var(--mut);padding:6px 0 10px;border-bottom:1px dashed var(--bd)}
+.hd b{display:block;color:var(--tx)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px;margin:14px 0}
+h1{margin:6px 0;font-size:1.7rem;color:var(--pri);text-align:center}
+h2{margin:4px 0 10px;font-size:1.15rem}
+p{margin:6px 0}
+.c{text-align:center}
+input{width:100%;padding:12px;border-radius:12px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;margin:10px 0}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 18px;background:var(--pri);color:#fff;font-weight:700}
+button.s{background:transparent;color:var(--pri);border:2px solid var(--pri)}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sec{padding:18px 8px;text-align:center;font-size:1rem;background:var(--bg);color:var(--tx);border:2px solid var(--bd);position:relative}
+.sec span{display:block;font-size:2rem}
+.sec.d{border-color:var(--ok)}
+.sec.d:after{content:"✓";position:absolute;top:6px;left:10px;color:var(--ok)}
+.vm{display:grid;gap:8px;font-size:.92rem}
+.vm div{background:var(--bg);border-radius:12px;padding:10px}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pri2);width:0;transition:width .3s}
+.o{display:block;width:100%;text-align:right;margin:8px 0;background:var(--bg);color:var(--tx);border:2px solid var(--bd);font-weight:400}
+.o.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--bg))}
+.o.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 20%,var(--bg))}
+.row{display:flex;justify-content:space-between;color:var(--mut);font-size:.9rem;margin-bottom:6px}
+.big{font-size:2.6rem;font-weight:800;color:var(--pri);text-align:center}
+.cert{border:6px double var(--pri);text-align:center;padding:22px 12px;background:var(--card)}
+.cert h2{color:var(--pri);font-size:1.4rem}
+.nm{font-size:1.6rem;font-weight:800;color:var(--pri2);margin:10px 0;border-bottom:2px solid var(--bd);display:inline-block;padding:0 20px}
+.sg{display:flex;justify-content:space-around;margin-top:18px;font-size:.9rem}
+.hide{display:none}
+.rv{font-size:.9rem;text-align:right}
+.rv div{padding:6px 0;border-bottom:1px solid var(--bd)}
+#sg{grid-template-columns:1fr}
+.sec div{font-size:1.1rem;margin-top:4px}
+.st{display:flex;align-items:center;gap:12px;text-align:right;width:100%;margin:8px 0;padding:14px;background:var(--bg);color:var(--tx);border:2px solid var(--bd);font-weight:400}
+.st span{font-size:2rem}.st b{display:block}.st.lk{opacity:.55}.st.dn{border-color:var(--ok)}
